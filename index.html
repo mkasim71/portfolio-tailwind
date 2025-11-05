@@ -1,12 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio Tailwind CSS</title>
     <link rel="stylesheet" href="dist/output.css" />
   </head>
-  <body>
+  <body class="dark:bg-slate-800 dark:text-slate-200">
     <!-- Header Start -->
     <header
       class="bg-transparent absolute top-0 left-0 w-full flex items-center z-10"
@@ -83,6 +83,22 @@
                     >Contact</a
                   >
                 </li>
+                <li class="flex items-center pl-8">
+                  <div class="flex justify-center mb-5">
+                    <span class="text-sm text-slate-500 mr-2">Light</span>
+                    <input type="checkbox" id="dark-toggle" class="hidden" />
+                    <label for="dark-toggle">
+                      <div
+                        class="w-9 h-5 bg-slate-500 rounded-full flex items-center p-1 cursor-pointer"
+                      >
+                        <div
+                          class="w-4 h-4 bg-white rounded-full toggle-circle"
+                        ></div>
+                      </div>
+                    </label>
+                    <span class="text-sm text-slate-500 ml-2">Dark</span>
+                  </div>
+                </li>
               </ul>
             </nav>
           </div>
@@ -106,8 +122,8 @@
               Web Developer & <span class="text-dark">Maintenance</span>
             </h2>
             <p class="font-medium text-secondary mb-10 leading-relaxed">
-              Belajar web programming itu mudah dan menyenangkan bukan.
-              <span class="text-dark font-bold">bukan!</span>
+              Jika Butuh Landing Page, Undangan Pernikahan dll, hubungi saya.
+              <span class="text-dark font-bold">Best Price!</span>
             </p>
             <a
               href="#"
@@ -796,6 +812,16 @@
       </div>
     </footer>
     <!-- Footer End -->
+
+    <!-- Back to top Start -->
+    <a
+      href="#home"
+      id="to-top"
+      class="hidden fixed z-[9999] justify-center items-center bottom-4 right-4 h-14 w-14 p-4 bg-primary rounded-full hover:animate-pulse"
+    >
+      <span class="block w-5 h-5 border-t-2 border-l-2 rotate-45 mt-2"></span>
+    </a>
+    <!-- Back to top End -->
     <script src="dist/js/script.js"></script>
   </body>
 </html>
